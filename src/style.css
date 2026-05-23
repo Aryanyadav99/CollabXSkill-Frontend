@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f1ebff;
+  color: #1f2937;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #111827;
+}
+
+.text-slate-400,
+.text-slate-500,
+.text-slate-600 {
+  color: #334155;
+}
+
+.brand-2d {
+  color: #111827;
+  text-shadow: 0 1px 0 #c4b5fd, 0 2px 0 #a78bfa, 0 10px 18px rgba(15, 23, 42, 0.08);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: rgba(124, 58, 237, 0.2);
+  color: #111827;
+}
